@@ -27,9 +27,10 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run lint
+      # Domain sendiri rupiahrapi.rapikita.com (sejak 5 Des 2026): tanpa awalan
+      # /rupiahrapi-web. Alamat lama debu-distric10.github.io/rupiahrapi-web/...
+      # (termasuk unduhan APK) dialihkan GitHub ke domain ini.
       - run: npm run build
-        env:
-          BASE_PATH: /rupiahrapi-web
       - uses: actions/upload-pages-artifact@v5
         with:
           path: out
