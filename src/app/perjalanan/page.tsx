@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { labelStatus, perjalanan } from "@/lib/perjalanan";
 import { situs } from "@/lib/situs";
 import styles from "./perjalanan.module.css";
@@ -49,8 +48,11 @@ export default function PerjalananPage() {
 
       <div className={`note ${styles.outro}`}>
         Punya ide fitur? Kirim ke{" "}
-        <a href={`mailto:${situs.email}`}>{situs.email}</a>. Mau mencoba lebih
-        dulu? <Link href="/unduh">Unduh akses awal (beta)</Link>.
+        <a href={`mailto:${situs.email}`}>{situs.email}</a>. Siap mencoba?{" "}
+        <a href={situs.playStore} rel="noopener">
+          Unduh di Google Play
+        </a>
+        .
       </div>
     </div>
   );

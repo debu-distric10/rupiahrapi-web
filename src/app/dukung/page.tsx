@@ -43,7 +43,13 @@ export default function DukungPage() {
       <h2>Dukungan lain yang juga berarti</h2>
       <ul>
         <li>Ceritakan RupiahRapi ke teman kantor atau keluarga.</li>
-        <li>Beri ulasan di Google Play setelah aplikasinya tayang.</li>
+        <li>
+          Beri ulasan di{" "}
+          <a href={situs.playStore} rel="noopener">
+            Google Play
+          </a>
+          .
+        </li>
         <li>
           Kirim saran atau laporan masalah ke{" "}
           <a href={`mailto:${situs.email}`}>{situs.email}</a>.

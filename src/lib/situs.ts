@@ -3,8 +3,9 @@ export const situs = {
   nama: "RupiahRapi",
   slogan: "Gaji, tabungan, dan tagihan rapi di satu aplikasi",
   email: "rupiahrapi.app@gmail.com",
-  /** Diisi setelah aplikasi tayang di Google Play. */
-  playStore: null as string | null,
+  /** Halaman resmi RupiahRapi di Google Play. */
+  playStore:
+    "https://play.google.com/store/apps/details?id=com.rupiahrapi.app",
   /** Halaman Trakteer (diisi setelah akun dibuat). */
   trakteer: null as string | null,
 };

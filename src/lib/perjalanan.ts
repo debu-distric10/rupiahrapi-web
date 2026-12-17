@@ -71,13 +71,34 @@ export const perjalanan: Tonggak[] = [
     ],
   },
   {
-    status: "rencana",
-    tanggal: null,
-    judul: "Tayang di Google Play",
+    status: "rilis",
+    tanggal: "16 Desember 2026",
+    judul: "Tayang di Google Play · 1.2.0",
     ringkas:
-      "Setelah uji tertutup selesai, RupiahRapi bisa dipasang dan " +
-      "diperbarui langsung dari Google Play.",
-    poin: [],
+      "RupiahRapi resmi hadir di Google Play dengan tampilan baru dan fitur " +
+      "pencatatan yang makin lengkap.",
+    poin: [
+      {
+        ikon: "🎨",
+        teks: "Tampilan baru yang lebih segar, termasuk logo baru dan animasi pindah menu",
+      },
+      {
+        ikon: "💳",
+        teks: "Kartu rekening & target bergaya: warna bank, gambar bawaan, atau foto sendiri (terenkripsi)",
+      },
+      {
+        ikon: "📄",
+        teks: "Ekspor data ke Excel (.xlsx) dan laporan PDF A4, diproses lokal di HP",
+      },
+      {
+        ikon: "📊",
+        teks: "Statistik mingguan, bulanan, hingga 12 bulan lengkap dengan catatan umur data",
+      },
+      {
+        ikon: "🔒",
+        teks: "Perbaikan kunci aplikasi, PIN Dokumen, jatuh tempo utang, dan backup",
+      },
+    ],
   },
 ];
 

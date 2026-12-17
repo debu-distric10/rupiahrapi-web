@@ -1,87 +1,76 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { daftarRilis, rilis } from "@/lib/rilis";
-import { aset, situs } from "@/lib/situs";
+import { situs } from "@/lib/situs";
 
 export const metadata: Metadata = {
-  title: "Akses awal (beta)",
+  title: "Unduh",
   description:
-    "Coba RupiahRapi lebih dulu: unduh versi akses awal (beta) untuk Android sebelum tayang di Google Play.",
+    "Unduh RupiahRapi resmi di Google Play untuk Android. Gratis, tanpa iklan, tanpa akun, dan data terenkripsi hanya di HP.",
 };
 
 export default function UnduhPage() {
   return (
     <div className="wrap page prose">
-      <h1>RupiahRapi akses awal (beta)</h1>
+      <h1>Unduh RupiahRapi</h1>
       <p>
-        RupiahRapi segera hadir di Google Play. Sambil menunggu, kamu bisa
-        mencoba versi <strong>akses awal (beta)</strong> untuk Android dari file
-        APK di bawah ini. Gratis, tanpa iklan, dan tanpa akun.
+        RupiahRapi sudah tersedia resmi di Google Play untuk HP Android. Gratis,
+        tanpa iklan, tanpa akun — dan bukan aplikasi pinjaman.
       </p>
 
-      <div className="rilis-grid">
-        {daftarRilis.slice(0, 2).map((r, i) => (
-          <article key={r.versi}>
-            <h2 style={{ marginTop: 0 }}>
-              RupiahRapi {r.versi}
-              {i === 0 ? <span className="badge">Terbaru</span> : null}
-            </h2>
-            <p className="meta">
-              {r.tanggal} · {r.ukuran} · {r.minimumAndroid} ke atas
-            </p>
-            <ul>
-              {r.baru.map((b) => (
-                <li key={b}>{b}</li>
-              ))}
-            </ul>
-            <a
-              className={i === 0 ? "btn btn-accent" : "btn"}
-              href={aset(r.file)}
-              download
-              type="application/vnd.android.package-archive"
-            >
-              ⬇ Unduh {r.versi}
-            </a>
-            <p className="muted sha">SHA-256: {r.sha256}</p>
-          </article>
-        ))}
-      </div>
-      <p className="muted">
-        Pilih yang <strong>Terbaru</strong>. Versi sebelumnya tetap tersedia
-        bila kamu butuh. Untuk HP Android 64-bit (hampir semua HP sejak 2017);
-        belum bisa dipakai di iPhone. Sudah memasang versi lama? Cukup pasang
-        yang baru di atasnya: datamu tetap aman.
-      </p>
+      <article>
+        <h2 style={{ marginTop: 0 }}>Google Play (Android)</h2>
+        <p className="meta">
+          Versi 1.2.0 · Gratis · Tanpa iklan · Android 7.0 ke atas
+        </p>
+        <p className="muted">
+          Pembaruan aplikasi berjalan otomatis lewat Google Play. Belum tersedia
+          untuk iPhone.
+        </p>
+        <a
+          className="btn btn-accent"
+          href={situs.playStore}
+          rel="noopener"
+        >
+          Unduh di Google Play
+        </a>
+      </article>
 
-      <h2>Cara memasang</h2>
+      <h2>Pindah dari versi beta (APK lama)</h2>
+      <p>
+        Kalau kamu sebelumnya memasang RupiahRapi dari file APK akses awal,
+        Google Play tidak bisa langsung menimpanya. Ikuti langkah singkat ini
+        supaya seluruh catatanmu tetap utuh:
+      </p>
       <ol>
-        <li>Buka halaman ini di HP Android, lalu ketuk <strong>Unduh {rilis.versi}</strong>.</li>
-        <li>Setelah selesai, buka file <strong>rupiahrapi-{rilis.versi}.apk</strong> dari notifikasi atau folder Download.</li>
         <li>
-          Jika muncul peringatan &ldquo;sumber tidak dikenal&rdquo;, ketuk{" "}
-          <strong>Setelan</strong> dan izinkan browser untuk memasang aplikasi,
-          lalu kembali dan ketuk <strong>Instal</strong>.
+          <strong>Cadangkan data</strong> di aplikasi lama lewat{" "}
+          <strong>Pengaturan → Backup &amp; pulihkan → Buat backup</strong>.
         </li>
-        <li>Buka RupiahRapi. Mau coba dulu? Pilih <strong>Coba dulu dengan data contoh</strong>.</li>
+        <li>
+          <strong>Simpan file backup di luar HP</strong> (misalnya salin ke
+          komputer, flashdisk, atau Google Drive) agar aman saat aplikasi lama
+          dihapus.
+        </li>
+        <li>
+          <strong>Hapus (uninstall) aplikasi lama</strong> dari HP.
+        </li>
+        <li>
+          <strong>Pasang RupiahRapi dari Google Play</strong> lewat tombol di
+          atas.
+        </li>
+        <li>
+          <strong>Pulihkan data</strong> lewat{" "}
+          <strong>Pengaturan → Backup &amp; pulihkan → Pulihkan dari file</strong>{" "}
+          (atau tombol <strong>Pulihkan backup</strong> di layar awal).
+        </li>
       </ol>
 
-      <h2>Perlu diketahui</h2>
-      <ul>
-        <li>
-          Ini versi beta: fitur sudah lengkap, tapi mungkin masih ada yang perlu dirapikan. Kalau menemukan masalah, kabari kami di{" "}
-          <a href={`mailto:${situs.email}`}>{situs.email}</a>.
-        </li>
-        <li>
-          Saat RupiahRapi tayang di Google Play, versi APK ini tidak bisa
-          langsung diperbarui dari sana. Buat <strong>backup</strong> dulu
-          (Pengaturan → Backup &amp; pulihkan), hapus aplikasi ini, pasang
-          dari Google Play, lalu pulihkan backup-nya.
-        </li>
-        <li>
-          Datamu tetap tersimpan terenkripsi di HP, tidak dikirim ke mana pun.
-          Baca <Link href="/privasi">kebijakan privasi</Link>.
-        </li>
-      </ul>
+      <p className="muted">
+        Datamu tetap tersimpan terenkripsi di HP, tidak dikirim ke mana pun.
+        Baca <Link href="/privasi">kebijakan privasi</Link>. Kalau butuh
+        bantuan, kirim email ke{" "}
+        <a href={`mailto:${situs.email}`}>{situs.email}</a>.
+      </p>
     </div>
   );
 }

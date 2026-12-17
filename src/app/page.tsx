@@ -47,20 +47,13 @@ export default function BerandaPage() {
           iklan, tanpa akun — dan bukan aplikasi pinjaman.
         </p>
         <div className={styles.actions}>
-          {situs.playStore ? (
-            <a className="btn btn-accent" href={situs.playStore}>
-              Unduh di Google Play
-            </a>
-          ) : (
-            <>
-              <span className="btn btn-accent" aria-disabled="true">
-                Segera di Google Play
-              </span>
-              <Link className="btn" href="/unduh">
-                Unduh akses awal (beta)
-              </Link>
-            </>
-          )}
+          <a
+            className="btn btn-accent"
+            href={situs.playStore}
+            rel="noopener"
+          >
+            Unduh di Google Play
+          </a>
         </div>
       </section>
 
