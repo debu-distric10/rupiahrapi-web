@@ -1,4 +1,4 @@
-/* Warna sama dengan aplikasi: teal + kunyit (BrandColors di app_theme.dart). */
+/* Warna sama dengan aplikasi 1.2.0 Desain 2.0: teal + jambu (BrandColors & AppTheme di app_theme.dart). */
 :root {
   --bg: #f4f6f5;
   --card: #ffffff;
@@ -8,9 +8,13 @@
   --primary: #0f6e66;
   --on-primary: #ffffff;
   --primary-soft: #e3f2ef;
-  --accent: #f2b544;
-  --accent-soft: #fdf3dc;
-  --accent-ink: #6b4a0c;
+  --accent: #ff8fa3;
+  --on-accent: #142220;
+  --accent-soft: #ffe8ed;
+  --accent-ink: #7a2944;
+  --logo-back: #7fe0c4;
+  --logo-front: #0b3f3a;
+  --logo-chip: #fff4e6;
   --income: #1e6fb8;
   --expense: #b4500b;
   --radius: 20px;
@@ -20,15 +24,19 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #0e1716;
-    --card: #152120;
+    --card: #17221f;
     --ink: #eef3f1;
     --muted: #a3b3af;
     --line: #26332f;
     --primary: #7fd6c8;
     --on-primary: #08302c;
     --primary-soft: #123a35;
-    --accent-soft: #3a2e12;
-    --accent-ink: #f5cf80;
+    --accent: #ff8fa3;
+    --on-accent: #142220;
+    --accent-soft: #3b2129;
+    --accent-ink: #ffc2cf;
+    --logo-front: #fff4e6;
+    --logo-chip: #0b3f3a;
     --income: #8ec3f2;
     --expense: #f2a46b;
     color-scheme: dark;
@@ -93,7 +101,7 @@ h3 {
   display: flex;
   align-items: center;
   gap: 10px;
-  color: var(--ink);
+  color: var(--logo-front);
   text-decoration: none;
   font-weight: 800;
   font-size: 19px;
@@ -180,7 +188,7 @@ h3 {
 
 .btn-accent {
   background: var(--accent);
-  color: #1c2433;
+  color: var(--on-accent);
 }
 
 .btn[aria-disabled="true"] {
