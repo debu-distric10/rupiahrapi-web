@@ -1,0 +1,254 @@
+.header {
+  max-width: 760px;
+  margin: 0 auto 24px;
+}
+
+.header h1 {
+  font-size: clamp(26px, 5vw, 36px);
+  font-weight: 800;
+  margin: 10px 0 8px;
+}
+
+.lead {
+  color: var(--muted);
+  font-size: 16.5px;
+  margin: 0;
+}
+
+.badgeRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.featured {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  border-radius: var(--radius);
+  background: var(--primary-soft);
+  border: 1px solid color-mix(in srgb, var(--primary) 22%, var(--line));
+  color: var(--ink);
+  text-decoration: none;
+  margin-bottom: 18px;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.featured:hover {
+  transform: translateY(-1px);
+  border-color: var(--primary);
+}
+
+.featuredTag {
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+.featured h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.featured p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.featuredCta {
+  margin-top: 4px;
+  font-weight: 700;
+  color: var(--primary);
+  font-size: 14.5px;
+}
+
+.demoNote {
+  margin-bottom: 28px;
+  font-size: 14.5px;
+  line-height: 1.55;
+}
+
+.group {
+  margin-bottom: 32px;
+}
+
+.groupTitle {
+  font-size: 20px;
+  font-weight: 800;
+  margin: 0 0 14px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.chapterCard {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 18px;
+  border-radius: 18px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.chapterCard:hover {
+  transform: translateY(-1px);
+  border-color: var(--primary);
+}
+
+.chapterNum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 26px;
+  border-radius: 8px;
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.chapterCard h3 {
+  margin: 4px 0 0;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.chapterCard p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.5;
+}
+
+/* Navigasi bab sebelumnya & berikutnya */
+.pager {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.pagerCard {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 18px;
+  border-radius: 16px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+  min-height: 76px;
+  transition: border-color 0.15s ease;
+}
+
+.pagerCard:hover {
+  border-color: var(--primary);
+}
+
+.pagerNext {
+  text-align: right;
+  align-items: flex-end;
+}
+
+.pagerLabel {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.pagerTitle {
+  font-size: 15.5px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.backAll {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.ctaBox {
+  margin-top: 24px;
+  padding: 24px 20px;
+  border-radius: var(--radius);
+  background: var(--card);
+  border: 1px solid var(--line);
+  text-align: center;
+}
+
+.ctaBox h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.ctaBox p {
+  margin: 0 0 18px;
+  color: var(--muted);
+}
+
+.ctaActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btnSecondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 999px;
+  border: 1.5px solid var(--primary);
+  background: transparent;
+  color: var(--primary);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.btnSecondary:hover {
+  background: var(--primary-soft);
+}
+
+@media (max-width: 600px) {
+  .pager {
+    grid-template-columns: 1fr;
+  }
+
+  .pagerNext {
+    text-align: left;
+    align-items: flex-start;
+  }
+}

@@ -38,6 +38,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <span>{situs.nama}</span>
             </Link>
             <nav aria-label="Menu utama" className="nav">
+              <Link href="/panduan">Panduan</Link>
               <Link href="/unduh">Unduh</Link>
               <Link href="/perjalanan">Perjalanan</Link>
               <Link href="/privasi">Privasi</Link>
@@ -49,6 +50,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <footer className="foot">
           <div className="wrap foot-inner">
             <span>© 2026 {situs.nama}</span>
+            <Link href="/panduan">Panduan</Link>
+            <Link href="/masalah">Masalah</Link>
             <Link href="/perjalanan">Perjalanan</Link>
             <Link href="/privasi">Kebijakan Privasi</Link>
             <a href={`mailto:${situs.email}`}>{situs.email}</a>

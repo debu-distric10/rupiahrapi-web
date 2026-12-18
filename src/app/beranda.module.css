@@ -98,3 +98,20 @@
     color: var(--ink);
   }
 }
+
+.guideLinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 24px;
+  margin-top: 22px;
+}
+
+.linkBtn {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.linkBtn:hover {
+  text-decoration: underline;
+}

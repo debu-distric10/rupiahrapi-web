@@ -36,6 +36,25 @@ const fitur = [
   },
 ];
 
+const masalahRingkas = [
+  {
+    judul: "Gaji habis sebelum akhir bulan",
+    isi: "Sisa aman harian sampai tanggal gajian berikutnya dan garis posisi aman di anggaran membantu melihat laju belanja sejak pertengahan bulan.",
+  },
+  {
+    judul: "Lupa tagihan, cicilan, atau arisan",
+    isi: "Pengingat jatuh tempo H-1 dan hari H, dilengkapi strip 30 hari ke depan untuk melihat proyeksi saldo setelah tagihan.",
+  },
+  {
+    judul: "Potongan slip gaji, THR, & lembur membingungkan",
+    isi: "Simpan rincian slip gaji (termasuk baca foto lokal) dan hitung perkiraan PPh 21 TER, BPJS, THR, serta lembur dengan aturan 2026.",
+  },
+  {
+    judul: "Malas mencatat & takut data keuangan bocor",
+    isi: "Catat cepat sekali ketuk atau tulis beberapa baris sekaligus; semua data disimpan terenkripsi lokal di HP tanpa akun dan tanpa server.",
+  },
+];
+
 export default function BerandaPage() {
   return (
     <>
@@ -75,6 +94,28 @@ export default function BerandaPage() {
             Lihat perjalanan RupiahRapi & apa yang baru →
           </Link>
         </p>
+      </section>
+
+      <section className="wrap">
+        <h2 className={styles.sectionTitle}>
+          Masalah sehari-hari yang dibantu RupiahRapi
+        </h2>
+        <div className={styles.grid}>
+          {masalahRingkas.map((m) => (
+            <article key={m.judul} className="card">
+              <h3>{m.judul}</h3>
+              <p className="muted">{m.isi}</p>
+            </article>
+          ))}
+        </div>
+        <div className={styles.guideLinks}>
+          <Link href="/masalah" className={styles.linkBtn}>
+            Lihat semua 10 masalah & batasan jujurnya →
+          </Link>
+          <Link href="/panduan" className={styles.linkBtn}>
+            Buka panduan pengguna lengkap (20 bab) →
+          </Link>
+        </div>
       </section>
 
       <section className="wrap">
