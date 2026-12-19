@@ -38,7 +38,7 @@ Folder ini berisi bahan dokumentasi resmi untuk pengguna **RupiahRapi** — apli
 | 15 | [Rumah Keuangan](15-rumah-keuangan.md) | Rapor kesiapan 5 bagian lokal yang terbuka penuh tanpa skor menghakimi. |
 | 16 | [Ekspor Excel & PDF](16-ekspor-excel-pdf.md) | Membuat berkas Excel (`.xlsx`) 8 sheet bergrafik dan laporan PDF A4 langsung di HP tanpa internet. |
 | 17 | [Cadangan, Keamanan & Privasi](17-cadangan-keamanan-privasi.md) | Backup terenkripsi `.rupiahrapi` berpassword, pulihkan saat ganti HP, kunci aplikasi, anti-intip, dan prinsip 100% lokal. |
-| 18 | [Tampilan & Kenyamanan](18-tampilan-dan-kenyamanan.md) | Mode Terang/Gelap/Ikuti HP, 6 gaya kartu Beranda, sapaan & tanggal gajian, dukungan huruf besar dan kurangi animasi. |
+| 18 | [Tampilan & Kenyamanan](18-tampilan-dan-kenyamanan.md) | Mode Terang/Gelap/Ikuti HP, 5 gaya kartu Beranda, sapaan & tanggal gajian, dukungan huruf besar dan kurangi animasi. |
 | 19 | [Pengaturan & Panduan](19-pengaturan-dan-panduan.md) | Peta menu Pengaturan, memutar ulang Panduan lengkap 13 langkah, Data lokal, dan status fitur yang belum tersedia. |
 | 20 | [Tanya-Jawab & Batasan Jujur](20-tanya-jawab-dan-batasan.md) | Pertanyaan yang sering muncul serta daftar keterbatasan RupiahRapi secara terbuka. |
 

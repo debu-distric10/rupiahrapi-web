@@ -20,13 +20,8 @@ Ketika kamu punya lebih dari satu rekening/e-wallet, ingin menyesuaikan warna at
 2. Di bagian atas tampil kartu **Total Saldo**; di bawahnya tampil tumpukan seluruh rekening aktifmu.
 3. Untuk menambah rekening baru, ketuk **`+ Tambah akun`**:
    - Isi nama akun (mis. *Mandiri Gaji*, *GoPay*, *Tabungan Nikah*).
-   - Pilih **jenis akun**:
-     - **Tunai** (uang di dompet)
-     - **Bank** (rekening bank harian)
-     - **E-money / e-wallet** (GoPay, OVO, DANA, ShopeePay, dll.)
-     - **Tabungan** (simpanan terpisah — tidak ikut hitungan uang harian di Beranda)
-     - **Investasi** (akun khusus investasi)
-   - Pilih mata uang (**Rupiah** atau salah satu dari **13 valas**) dan isi **saldo awal** jika sudah ada uang di dalamnya.
+   - Pilih **jenis akun** (salah satu dari lima): **Tunai** (uang di dompet), **Bank** (rekening bank harian), **E-money / e-wallet** (GoPay, OVO, DANA, ShopeePay, dll.), **Tabungan** (simpanan terpisah, tidak ikut hitungan uang harian di Beranda), atau **Investasi** (akun khusus investasi).
+   - Terakhir, pilih **mata uang** (**Rupiah** atau salah satu dari **13 valas**) dan isi **saldo awal** jika sudah ada uang di dalamnya. Mata uang ini terpisah dari jenis akun.
 4. Ketuk **Simpan**.
 
 ![Halaman Dompet menampilkan kartu Total Saldo dan tumpukan kartu rekening berwarna](gambar/04-dompet-01-daftar-kartu.png)
@@ -34,6 +29,8 @@ Ketika kamu punya lebih dari satu rekening/e-wallet, ingin menyesuaikan warna at
 ---
 
 ## 2. Fokus kartu & aksi cepat satu rekening
+
+> **Tersedia di versi berikutnya** — kartu terpilih naik ke depan beserta tombol Ubah akun/Transfer.
 
 1. Ketuk salah satu kartu di tumpukan (misalnya **BCA**).
 2. Kartu yang dipilih akan terangkat ke paling depan sementara kartu lain diredupkan agar fokusmu penuh pada rekening itu.

@@ -16,6 +16,8 @@ Setiap kali ada uang masuk (gaji, freelance, bonus), uang keluar (makan, transpo
 
 ## 1. Mencatat Keluar atau Masuk
 
+> **Tersedia di versi berikutnya** — ejaan terbilang, pratinjau saldo sesudah dicatat, tombol `+ Lagi`, dan kategori satu baris geser.
+
 1. Dari [Beranda](02-beranda.md), ketuk **`+ Catat`**, tombol cepat **Keluar**, atau tombol cepat **Masuk**.
 2. Di paling atas, pastikan jenis transaksi benar (**Keluar** atau **Masuk**).
 3. **Isi Nominal:**
@@ -30,7 +32,7 @@ Setiap kali ada uang masuk (gaji, freelance, bonus), uang keluar (makan, transpo
 6. **Atur Tanggal & Catatan (opsional):**
    - Bawaan adalah **Hari ini**; ketuk tombol **Kemarin** untuk mundur 1 hari cepat, atau ketuk baris tanggal untuk memilih tanggal lain.
    - Tambahkan catatan singkat jika perlu (mis. *Nasi padang*, *Bensin Pertalite*).
-7. Ketuk **Simpan** untuk menyimpan dan kembali, atau ketuk **`+ Lagi`** untuk menyimpan lalu langsung mengosongkan nominal & catatan (dompet, tanggal, dan jenis tetap sama) agar cepat mencatat beberapa transaksi beruntun.
+7. Ketuk **Simpan** untuk menyimpan dan kembali, atau ketuk **`+ Lagi`** untuk menyimpan lalu langsung mengosongkan nominal & catatan (dompet, tanggal, dan jenis tetap sama) agar cepat mencatat beberapa transaksi beruntun. Sesudah tersimpan muncul pesan singkat *Tersimpan (Rp…). Siap catat lagi.*
 
 ![Formulir Catat transaksi lengkap dengan chip Ulangi terbaru, tombol 000, Hitung, kategori satu baris, dan tombol Simpan serta + Lagi](gambar/03-catat-01-form-utama.png)
 
@@ -40,14 +42,18 @@ Setiap kali ada uang masuk (gaji, freelance, bonus), uang keluar (makan, transpo
 
 ## 2. Chip Ulangi terbaru & Kalkulator mini
 
+> **Tersedia di versi berikutnya** — chip Ulangi terbaru, tombol `000`/`Tiga nol`, dan kalkulator mini `Hitung`.
+
 - **Chip Ulangi terbaru:** tepat di bawah pilihan *Keluar / Masuk / Transfer*, muncul hingga **3 transaksi unik terakhirmu** (mis. *Belanja harian · Rp25.000*). Sekali ketuk, nominal, kategori, dompet, dan catatannya langsung terisi otomatis — cocok untuk kopi atau ongkos harian yang rutin sama.
-- **Kalkulator mini (`Hitung`):** jika kamu habis belanja beberapa barang sekaligus (mis. `35.000 + 18.000 + 12.000`), ketuk **`Hitung`**, lakukan operasi `+`, `−`, `×`, atau `÷`, lalu ketuk terapkan. Hasilnya dibulatkan ke bilangan bulat Rupiah dan menolak hasil nol atau negatif.
+- **Kalkulator mini (`Hitung`):** jika kamu habis belanja beberapa barang sekaligus (mis. `35.000 + 18.000 + 12.000`), ketuk **`Hitung`**, lakukan operasi `+`, `−`, `×`, atau `÷`, lalu ketuk **`Pakai`** untuk memasukkan hasilnya ke kolom jumlah. Di dalam kalkulator ada juga tombol **`Tiga nol`** untuk menambah `000` dengan cepat. Hasilnya dibulatkan ke bilangan bulat Rupiah dan menolak hasil nol atau negatif.
 
 ![Lembar kalkulator mini di dalam formulir Catat transaksi](gambar/03-catat-03-kalkulator-mini.png)
 
 ---
 
 ## 3. Tulis bebas (banyak baris sekaligus, 100% lokal tanpa AI)
+
+> **Tersedia di versi berikutnya** — fitur Tulis bebas.
 
 Kalau struk belanjaan menumpuk seharian dan kamu ingin mencatat beberapa transaksi sekaligus dari teks santai:
 

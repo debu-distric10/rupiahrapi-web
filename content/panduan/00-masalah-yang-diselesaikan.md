@@ -6,11 +6,15 @@ urutan: 0
 
 # Masalah yang Diselesaikan RupiahRapi
 
+> **Catatan versi:** butir yang bertanda **Tersedia di versi berikutnya** belum ada di aplikasi Play Store versi 1.2.0. Fitur lainnya sudah bisa dipakai sekarang.
+
 Mengatur uang sering gagal bukan karena orang tidak paham teori, melainkan karena kondisi sehari-hari: gaji habis sebelum akhir bulan, tagihan datang berbarengan, utang teman lupa ditagih, atau malas mencatat karena menunya rumit. Berikut 10 masalah nyata yang coba dibantu RupiahRapi — lengkap dengan batasan jujurnya.
 
 ---
 
 ## 1. Uang habis sebelum gajian dan tidak tahu lari ke mana
+
+> **Tersedia di versi berikutnya** — sorotan Hari paling boros minggu ini dan kalkulator Uang Bocor, serta bantuan catat cepat (chip Ulangi terbaru, `000`).
 
 **Situasi sehari-hari:** Baru tanggal 18, saldo di rekening dan e-wallet sudah menipis padahal merasa tidak membeli barang mahal. Karena pengeluaran tercecer antara tunai, transfer bank, dan QRIS, sulit melihat kebiasaan kecil mana yang paling menguras dompet.
 
@@ -27,6 +31,8 @@ Mengatur uang sering gagal bukan karena orang tidak paham teori, melainkan karen
 
 ## 2. Bingung berapa uang yang aman dipakai sampai gajian berikutnya
 
+> **Tersedia di versi berikutnya** — strip "30 hari ke depan" di Kalender.
+
 **Situasi sehari-hari:** Di tanggal muda saldo terlihat lega, lalu di tanggal tua mendadak panik karena lupa masih ada tagihan internet, kos, atau cicilan yang belum dibayar. Total saldo di rekening sering menipu karena sebagian uang sebenarnya sudah "punya pos".
 
 **Cara RupiahRapi membantu:**
@@ -38,6 +44,8 @@ Mengatur uang sering gagal bukan karena orang tidak paham teori, melainkan karen
 ---
 
 ## 3. Pengeluaran bulan ini sudah kebobolan tanpa terasa
+
+> **Tersedia di versi berikutnya** — garis "posisi aman hari ini" dan preset Bagi gaji 50/30/20.
 
 **Situasi sehari-hari:** Awalnya sudah berniat hemat, tetapi baru sadar batas pengeluaran terlampaui saat bulan hampir selesai. Menetapkan angka anggaran dari nol juga sering bikin bingung harus mulai dari berapa.
 
@@ -53,6 +61,8 @@ Mengatur uang sering gagal bukan karena orang tidak paham teori, melainkan karen
 
 ## 4. Mencatat transaksi manual terasa ribet dan rawan salah nol
 
+> **Tersedia di versi berikutnya** — ejaan terbilang, pratinjau saldo, `+ Lagi`, dan Tulis bebas.
+
 **Situasi sehari-hari:** Banyak orang berhenti mencatat di minggu kedua karena mengisi formulir terasa panjang, sering salah jumlah angka nol (Rp50.000 terketik Rp500.000), atau menumpuk banyak struk sekaligus di malam hari.
 
 **Cara RupiahRapi membantu:**
@@ -66,6 +76,8 @@ Mengatur uang sering gagal bukan karena orang tidak paham teori, melainkan karen
 ---
 
 ## 5. Lupa bayar tagihan rutin, langganan yang tak terpakai, dan biaya berkala
+
+> **Tersedia di versi berikutnya** — 6 preset Perawatan rutin dan saringan "Jarang dipakai".
 
 **Situasi sehari-hari:** Tagihan listrik, Wi-Fi, kos, atau langganan streaming sering baru diingat setelah lewat jatuh tempo. Biaya tidak bulanan seperti ganti oli motor, cuci AC, kuras toren, pajak STNK, atau PBB juga sering mengagetkan karena datang setahun atau beberapa bulan sekali.
 
@@ -107,6 +119,8 @@ Mengatur uang sering gagal bukan karena orang tidak paham teori, melainkan karen
 ---
 
 ## 8. Tidak tahu berapa lama dana darurat bertahan & ragu sebelum checkout
+
+> **Tersedia di versi berikutnya** — kalkulator Ketahanan Dana Darurat dan Apakah Worth It?, serta seluruh Rumah Keuangan.
 
 **Situasi sehari-hari:** Banyak orang tahu dana darurat penting, tetapi tidak pernah menghitung persis berapa bulan uang cairnya bisa bertahan jika pemasukan berhenti. Saat ada diskon, godaan membeli barang impulsif juga sulit ditimbang secara objektif.
 

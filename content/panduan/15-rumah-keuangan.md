@@ -6,6 +6,8 @@ urutan: 15
 
 # 15. Rumah Keuangan
 
+> **Tersedia di versi berikutnya** — seluruh bab ini menjelaskan fitur yang baru hadir di versi berikutnya.
+
 Banyak aplikasi menilai keuangan dengan huruf nilai atau skor angka yang justru membuat pengguna merasa bersalah di awal pemakaian. **Rumah Keuangan** memakai pendekatan yang berbeda: memeriksa apakah **5 bahan penyusun keuanganmu** sudah terpasang di HP ini, dengan bahasa yang tenang dan terbuka penuh.
 
 ## Kapan bagian ini berguna

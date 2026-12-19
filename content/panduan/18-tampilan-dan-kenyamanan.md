@@ -1,6 +1,6 @@
 ---
 judul: Tampilan & Kenyamanan
-ringkasan: Mengatur tema Terang, Gelap, atau Ikuti HP, memilih 6 gaya kartu Beranda, sapaan personal, serta dukungan huruf besar dan kurangi animasi HP.
+ringkasan: Mengatur tema Terang, Gelap, atau Ikuti HP, memilih 5 gaya kartu Beranda, sapaan personal, serta dukungan huruf besar dan kurangi animasi HP.
 urutan: 18
 ---
 
@@ -36,7 +36,7 @@ Berikut contoh tampilan **Mode Gelap** pada Beranda, Keuangan, dan Statistik:
 
 Di kelompok **Tampilan & sapaan** yang sama, kamu bisa mengatur:
 
-- **Gaya kartu:** memilih tampilan kartu Total Saldo di [Beranda](02-beranda.md) (bawaan: **Remi**, tersedia 6 pilihan termasuk Kipas, Tumpuk, dan lainnya).
+- **Gaya kartu:** memilih tampilan kartu Total Saldo di [Beranda](02-beranda.md) (bawaan: **Remi**, tersedia 5 pilihan: Tumpuk, Roda, Geser samping, Remi, dan Kipas).
 - **Nama & panggilan:** ubah nama atau sapaan (`Kak`, `Mas`, `Mbak`, `Pak`, `Bu`, atau nama saja), atau kosongkan seluruhnya bila lebih suka Beranda tanpa nama.
 - **Tanggal gajian:** ubah atau kosongkan tanggal gajian bulanan (`1–31`) kapan saja.
 

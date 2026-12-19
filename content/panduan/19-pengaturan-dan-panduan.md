@@ -16,6 +16,8 @@ Ketika ingin memutar ulang panduan lengkap fitur, mencadangkan/mengekspor data, 
 
 ## 1. Peta menu Pengaturan
 
+> **Tersedia di versi berikutnya** — susunan Pengaturan versi ringkas (5 kelompok).
+
 Dari [Beranda](02-beranda.md), ketuk ikon **Pengaturan** di pojok kanan atas:
 
 1. **Bantuan (2 kartu sejajar di paling atas):**

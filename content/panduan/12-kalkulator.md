@@ -34,7 +34,7 @@ Ketuk tab **Kalkulator** di menu bawah. Di paling atas tampil kartu utama **Gaji
 
 ## 2. THR & Lembur
 
-- **THR:** masukkan upah sebulan dan masa kerja (dalam bulan). Jika masa kerja kurang dari 12 bulan, kalkulator menghitung **THR proporsional** (`masa kerja ÷ 12 × upah`), disertai perkiraan tambahan potongan PPh 21 pada bulan THR serta info batas pembayaran H-7 Lebaran.
+- **THR:** masukkan upah sebulan dan masa kerja (dalam bulan). Jika masa kerja kurang dari 12 bulan, kalkulator menghitung **THR proporsional** (masa kerja dibagi 12, lalu dikali upah), disertai perkiraan tambahan potongan PPh 21 pada bulan THR serta info batas pembayaran H-7 Lebaran.
 - **Lembur:** masukkan gaji pokok + tunjangan tetap, pilih sistem kerja **5 hari** atau **6 hari**, hari kerja biasa atau hari libur, serta jumlah jam lembur. Perhitungan memakai rumus resmi upah per jam `1/173` dari upah sebulan (termasuk aturan 75% bila ada tunjangan tidak tetap).
 
 ---
@@ -48,6 +48,8 @@ Ketuk tab **Kalkulator** di menu bawah. Di paling atas tampil kartu utama **Gaji
 
 ## 4. Uang Bocor
 
+> **Tersedia di versi berikutnya** — kalkulator Uang Bocor.
+
 Kebiasaan kecil Rp20.000–Rp35.000 sering tidak terasa per hari, tapi angkanya mengejutkan bila dihitung setahun.
 
 1. Buka **Kalkulator → Uang Bocor**.
@@ -60,6 +62,8 @@ Kebiasaan kecil Rp20.000–Rp35.000 sering tidak terasa per hari, tapi angkanya 
 
 ## 5. Apakah Worth It? (Cek sebelum checkout)
 
+> **Tersedia di versi berikutnya** — kalkulator Apakah Worth It?
+
 1. Buka **Kalkulator → Apakah Worth It?**.
 2. Masukkan nama barang, harganya (mis. sepatu `Rp850.000`), gaji bulananmu (otomatis terisi dari slip terakhir bila ada), dan perkiraan berapa kali barang itu akan dipakai.
 3. Kalkulator menghitung harga barang setara **berapa jam & hari kerja** (basis 173 jam/bulan), **biaya per pemakaian**, persen penghasilan, dan dampaknya ke saldo harianmu — lengkap dengan tombol **Nabung dulu lewat Target**.
@@ -69,6 +73,8 @@ Kebiasaan kecil Rp20.000–Rp35.000 sering tidak terasa per hari, tapi angkanya 
 ---
 
 ## 6. Ketahanan Dana Darurat
+
+> **Tersedia di versi berikutnya** — kalkulator Ketahanan Dana Darurat.
 
 1. Buka **Kalkulator → Dana Darurat**.
 2. Pilih rekening likuid yang ingin dihitung dan periksa pengeluaran bulanan (otomatis terisi dari rata-rata pengeluaran 3 bulan terakhir bila ada).

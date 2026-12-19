@@ -16,6 +16,8 @@ Setiap minggu untuk mengecek tagihan apa yang sebentar lagi datang, melihat apak
 
 ## 1. Mode Jadwal & Strip "30 hari ke depan"
 
+> **Tersedia di versi berikutnya** — strip "30 hari ke depan" beserta proyeksi saldo.
+
 1. Buka tab **Keuangan → Kalender Keuangan**.
 2. Pada mode bawaan **Jadwal**, titik berwarna pada tiap tanggal menandai agenda penting:
    - **Gajian** (dari slip gaji asli, atau perkiraan dari slip terakhir / tanggal gajian pilihanmu)
@@ -34,6 +36,8 @@ Setiap minggu untuk mengecek tagihan apa yang sebentar lagi datang, melihat apak
 ---
 
 ## 2. Mode Peta keluar & Arus bersih (Spending Heatmap)
+
+> **Tersedia di versi berikutnya** — Peta keluar dan Arus bersih.
 
 Di atas kotak kalender, tersedia tiga pilihan chip tampilan:
 

@@ -39,6 +39,8 @@ Minimal sebulan sekali untuk membuat cadangan aman, saat akan ganti HP atau meng
 
 ## 3. Kartu Kesiapan keamanan & cadangan + fitur keamanan
 
+> **Tersedia di versi berikutnya** — kartu Kesiapan keamanan & cadangan.
+
 Di [Pengaturan](19-pengaturan-dan-panduan.md), kartu **Kesiapan keamanan & cadangan** merangkum 3 kebiasaan penting sekaligus (`X dari 3 siap`):
 
 1. **Kunci HP atau PIN Dokumen** sudah aktif.

@@ -36,6 +36,8 @@ Agar kamu tidak pernah lupa jatuh tempo, tahu total beban rutin setara per bulan
 
 ## 3. Memantau langganan "Jarang dipakai"
 
+> **Tersedia di versi berikutnya** — saringan "Jarang dipakai".
+
 1. Di bagian atas halaman Tagihan, kartu ringkasan menampilkan perkiraan **Setara rutin per bulan** dari seluruh tagihan aktifmu (tagihan berkala dibagi jumlah bulannya).
 2. Jika ada langganan yang jarang kamu pakai (mis. layanan streaming yang sebulan tidak dibuka), ketuk tombol chip **Tandai jarang dipakai** di bawah tagihan tersebut.
 3. Lencana **Jarang dipakai** langsung muncul, dan kamu bisa mengetuk saringan **Semua / Bulanan / Berkala / Jarang dipakai** untuk melihat daftar langganan yang layak dievaluasi atau dihentikan.
@@ -43,6 +45,8 @@ Agar kamu tidak pernah lupa jatuh tempo, tahu total beban rutin setara per bulan
 ---
 
 ## 4. Preset Perawatan rutin rumah & kendaraan
+
+> **Tersedia di versi berikutnya** — preset Perawatan rutin.
 
 Biaya non-bulanan seperti ganti oli atau pajak STNK sering lupa dianggarkan karena tidak datang tiap bulan.
 

@@ -16,12 +16,14 @@ Setiap pagi sebelum beraktivitas atau sebelum memutuskan belanja — cukup buka 
 
 ## Bagian-bagian di Beranda
 
+> **Tersedia di versi berikutnya** — tombol cepat Statistik, kartu *Mulai dari sini* sebagai daftar pintar, dan gaya kartu Remi sebagai bawaan (Remi sendiri sudah ada).
+
 ![Layar Beranda RupiahRapi menampilkan kartu Total Saldo, tombol cepat 5 ikon, dan Sisa aman menuju gajian](gambar/02-beranda-01-ringkasan.png)
 
 1. **Header sapaan & tombol kanan atas:**
    - Menampilkan tanggal hari ini dan sapaan personal (mis. *Selamat pagi, Kak Amel*) jika kamu mengisinya.
    - **Ikon mata:** menyembunyikan atau menampilkan nominal saldo.
-   - **Ikon lonceng:** pintasan ke pengingat/notifikasi jatuh tempo.
+   - **Ikon lonceng:** membuka halaman **Tagihan**.
    - **Ikon pengaturan:** membuka [Pengaturan](19-pengaturan-dan-panduan.md).
 2. **Kartu Total Saldo:**
    - Menampilkan total saldo Rupiah seluruh rekening aktifmu beserta proporsi 3 rekening terbesar (mis. *BCA 77% · Tabungan BRI 22% · GoPay 1%*).
@@ -59,8 +61,8 @@ Saat membuka aplikasi di kereta, kantor, atau kafe dan tidak ingin nominal uangm
 
 Kamu bisa mengubah tampilan tumpukan kartu Total Saldo di Beranda tanpa mengubah data saldonya:
 
-1. Tepat di bawah kartu Total Saldo, ketuk tombol panah **`<` / `>`** untuk berganti gaya langsung, atau ketuk **Ganti gaya kartu**.
-2. Pilih salah satu dari **6 gaya kartu** yang tersedia (bawaan: **Remi**).
+1. Tepat di bawah kartu Total Saldo, ketuk **Ganti gaya kartu**. (Panah **`<` / `>`** di sana hanya berpindah antar kartu rekening, bukan mengganti gaya.)
+2. Pilih salah satu dari **5 gaya kartu** (Tumpuk, Roda, Geser samping, Remi, Kipas) yang tersedia (bawaan: **Remi**).
 3. Tutup lembar pilihan — tampilan Beranda langsung berubah dan tersimpan otomatis.
 
 ![Lembar pilihan Ganti gaya kartu utama di Beranda](gambar/02-beranda-03-ganti-gaya-kartu.png)

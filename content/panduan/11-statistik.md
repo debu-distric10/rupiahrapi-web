@@ -26,6 +26,8 @@ Di akhir minggu atau akhir bulan untuk meninjau apakah pengeluaranmu membaik dib
 
 ## 2. Grafik & sorotan lokal di Statistik
 
+> **Tersedia di versi berikutnya** — sorotan Hari paling boros minggu ini dan Saldo tertinggi/terendah.
+
 Pada sub-tab **Ringkasan** (dan sub-tab detailnya), kamu dapat melihat:
 
 - **Kartu Analisis lokal:** 2–3 poin ringkas otomatis di HP-mu (mis. *Bulan ini kamu menyisihkan 31% dari pemasukan*, *Pengeluaran terbesar bulan ini: Sewa & kos*, serta *Rata-rata pengeluaran per bulan*).
