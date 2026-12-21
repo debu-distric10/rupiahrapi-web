@@ -102,7 +102,7 @@ export const perjalanan: Tonggak[] = [
   },
   {
     status: "rilis",
-    tanggal: "Desember 2026",
+    tanggal: "20 Desember 2026",
     judul: "Pembaruan 1.3.0",
     ringkas:
       "Utang, cicilan, dan target tabungan kini bisa dicatat dalam Rupiah, " +
