@@ -1,6 +1,8 @@
 /** Data situs yang dipakai di banyak halaman. */
 export const situs = {
   nama: "RupiahRapi",
+  /** Alamat resmi situs (dipakai untuk sitemap, canonical, dan Open Graph). */
+  url: "https://rupiahrapi.rapikita.com",
   slogan: "Gaji, tabungan, dan tagihan rapi di satu aplikasi",
   email: "rupiahrapi.app@gmail.com",
   /** Halaman resmi RupiahRapi di Google Play. */

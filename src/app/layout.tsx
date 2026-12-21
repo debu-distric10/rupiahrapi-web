@@ -17,20 +17,62 @@ const jakarta = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(situs.url),
   title: {
-    default: `${situs.nama} — ${situs.slogan}`,
+    default: `${situs.nama}: Aplikasi Catat Keuangan & Pengeluaran Gratis`,
     template: `%s · ${situs.nama}`,
   },
   description:
-    "Aplikasi pencatat keuangan gratis untuk karyawan di Indonesia: slip " +
-    "gaji, PPh 21 & BPJS, THR, zakat, tabungan, dan tagihan. Data " +
-    "terenkripsi, hanya di HP.",
+    "Aplikasi catat keuangan pribadi gratis untuk karyawan di Indonesia: " +
+    "catat pengeluaran, anggaran, slip gaji, PPh 21 & BPJS, THR, zakat, " +
+    "tabungan, dan tagihan. Tanpa iklan, data terenkripsi hanya di HP.",
+  keywords: [
+    "aplikasi catat keuangan",
+    "pencatat pengeluaran",
+    "aplikasi keuangan pribadi",
+    "catatan keuangan harian",
+    "budget planner",
+    "kalkulator gaji bersih",
+    "kalkulator PPh 21",
+    "kalkulator THR",
+    "pengingat tagihan",
+  ],
+  alternates: { canonical: "./" },
+  openGraph: {
+    type: "website",
+    locale: "id_ID",
+    siteName: situs.nama,
+    url: situs.url,
+    title: `${situs.nama}: Aplikasi Catat Keuangan & Pengeluaran Gratis`,
+    description:
+      "Catat pengeluaran, atur anggaran, hitung gaji bersih, THR, dan zakat. " +
+      "Gratis, tanpa iklan, tanpa akun.",
+  },
+  twitter: { card: "summary" },
+};
+
+const dataTerstruktur = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  name: situs.nama,
+  url: situs.url,
+  applicationCategory: "FinanceApplication",
+  operatingSystem: "Android 7.0+",
+  inLanguage: "id",
+  description:
+    "Aplikasi catat keuangan pribadi gratis untuk karyawan di Indonesia.",
+  downloadUrl: situs.playStore,
+  offers: { "@type": "Offer", price: "0", priceCurrency: "IDR" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="id" className={jakarta.variable}>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(dataTerstruktur) }}
+        />
         <header className="top">
           <div className="wrap top-inner">
             <Link className="brand" href="/">
