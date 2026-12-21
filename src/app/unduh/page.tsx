@@ -20,7 +20,7 @@ export default function UnduhPage() {
       <article>
         <h2 style={{ marginTop: 0 }}>Google Play (Android)</h2>
         <p className="meta">
-          Versi 1.2.0 · Gratis · Tanpa iklan · Android 7.0 ke atas
+          Versi 1.3.0 · Gratis · Tanpa iklan · Android 7.0 ke atas
         </p>
         <p className="muted">
           Pembaruan aplikasi berjalan otomatis lewat Google Play. Belum tersedia

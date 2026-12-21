@@ -16,8 +16,6 @@ Di awal bulan atau tepat setelah gajian, agar kamu tahu sejak pertengahan bulan 
 
 ## 1. Membaca halaman Anggaran & garis "posisi aman hari ini"
 
-> **Tersedia di versi berikutnya** — garis "posisi aman hari ini".
-
 1. Buka tab **Keuangan → Anggaran**.
 2. Pilih bulan yang ingin dilihat di pemilih bulan bagian atas.
 3. Setiap batang anggaran menampilkan:
@@ -38,8 +36,6 @@ Di awal bulan atau tepat setelah gajian, agar kamu tahu sejak pertengahan bulan 
 ---
 
 ## 3. Membagi gaji otomatis dengan preset 50/30/20
-
-> **Tersedia di versi berikutnya** — preset Bagi gaji 50/30/20.
 
 Kalau bingung menentukan angka batas dari nol:
 

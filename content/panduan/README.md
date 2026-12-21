@@ -46,7 +46,7 @@ Folder ini berisi bahan dokumentasi resmi untuk pengguna **RupiahRapi** — apli
 
 ## Catatan kejujuran & daftar tidak terverifikasi di HP
 
-Dokumentasi ini ditulis berdasarkan kode aplikasi RupiahRapi terkini (`main`, basis versi 1.2.0+7 beserta pembaruan lokal terbaru) dan diverifikasi langsung pada HP Android TECNO menggunakan paket Demo (`com.rupiahrapi.app.demo`) dalam **Mode Latihan** (data contoh fiktif).
+Dokumentasi ini ditulis berdasarkan kode aplikasi RupiahRapi terkini (`main`, basis versi 1.3.0+8) dan diverifikasi langsung pada HP Android TECNO menggunakan paket Demo (`com.rupiahrapi.app.demo`) dalam **Mode Latihan** (data contoh fiktif).
 
 ### Bagian yang tidak difoto karena membutuhkan izin sistem atau pengaturan HP
 1. **Kamera / pemilih foto galeri** (foto kartu rekening sendiri, foto kartu target, foto & OCR slip gaji, foto Dokumen Penting): membutuhkan izin kamera/galeri sistem Android sehingga dijelaskan lewat teks.

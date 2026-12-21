@@ -24,8 +24,6 @@ Saat pertama kali memasang RupiahRapi, atau ketika kamu ingin mencoba semua tomb
 
 ## 2. Layar sambutan & obrolan masuk pertama (3 langkah)
 
-> **Tersedia di versi berikutnya** — obrolan masuk pertama ini.
-
 Saat pertama kali dibuka dalam keadaan kosong, RupiahRapi menampilkan layar sambutan singkat. Kamu punya tiga pilihan:
 
 1. **Mulai sekarang** — masuk ke obrolan singkat 3 langkah untuk menyiapkan aplikasi:
@@ -40,8 +38,6 @@ Saat pertama kali dibuka dalam keadaan kosong, RupiahRapi menampilkan layar samb
 ---
 
 ## 3. Panduan otomatis 6 langkah di Beranda
-
-> **Tersedia di versi berikutnya** — panduan otomatis 6 langkah ini.
 
 Begitu pertama kali masuk ke Beranda, panduan singkat 6 langkah akan menyorot bagian-bagian utama tanpa memindahkanmu bolak-balik antar menu:
 
@@ -59,8 +55,6 @@ Ketuk **Lanjut** untuk membaca tiap langkah, atau ketuk **Lewati** jika ingin la
 ---
 
 ## 4. Mencoba aman lewat Mode Latihan & Misi Latihan
-
-> **Tersedia di versi berikutnya** — Misi Latihan di pita Mode Latihan (Mode Latihan sendiri sudah ada).
 
 Jika masih ragu takut salah pencet atau ingin melihat tampilan aplikasi saat datanya sudah banyak (lengkap dengan slip gaji, grafik statistik, tagihan, dan target), aktifkan **Mode Latihan**.
 

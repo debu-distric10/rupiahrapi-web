@@ -16,8 +16,6 @@ Sebulan atau beberapa bulan sekali saat kamu ingin melihat gambaran besar: *jika
 
 ## 1. Membaca kartu Kekayaan Bersih & sakelar Hitung piutang
 
-> **Tersedia di versi berikutnya** — sakelar Hitung piutang di Kekayaan Bersih.
-
 1. Buka tab **Keuangan → Aset & Investasi**.
 2. Di paling atas tampil kartu **Kekayaan Bersih** beserta rincian komponennya:
    - **Kas & rekening** (saldo Rupiah dan perkiraan valas bila kursnya tersedia)

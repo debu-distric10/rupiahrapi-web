@@ -16,8 +16,6 @@ Setiap pagi sebelum beraktivitas atau sebelum memutuskan belanja — cukup buka 
 
 ## Bagian-bagian di Beranda
 
-> **Tersedia di versi berikutnya** — tombol cepat Statistik, kartu *Mulai dari sini* sebagai daftar pintar, dan gaya kartu Remi sebagai bawaan (Remi sendiri sudah ada).
-
 ![Layar Beranda RupiahRapi menampilkan kartu Total Saldo, tombol cepat 5 ikon, dan Sisa aman menuju gajian](gambar/02-beranda-01-ringkasan.png)
 
 1. **Header sapaan & tombol kanan atas:**

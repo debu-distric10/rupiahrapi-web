@@ -30,8 +30,6 @@ Ketika kamu punya lebih dari satu rekening/e-wallet, ingin menyesuaikan warna at
 
 ## 2. Fokus kartu & aksi cepat satu rekening
 
-> **Tersedia di versi berikutnya** — kartu terpilih naik ke depan beserta tombol Ubah akun/Transfer.
-
 1. Ketuk salah satu kartu di tumpukan (misalnya **BCA**).
 2. Kartu yang dipilih akan terangkat ke paling depan sementara kartu lain diredupkan agar fokusmu penuh pada rekening itu.
 3. Tepat di bawah kartu terpilih muncul 3 tombol cepat (**Ubah akun**, **Ubah tampilan**, dan **Transfer**) beserta **5 transaksi terakhir** yang melibatkan rekening tersebut.

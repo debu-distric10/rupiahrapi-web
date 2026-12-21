@@ -62,11 +62,6 @@ export default function PanduanIndexPage() {
         fitur bisa ditunjukkan tanpa memakai data pribadi siapa pun.
       </div>
 
-      <div className="note">
-        <strong>Catatan versi:</strong> panduan ini mengikuti versi terbaru.
-        Bagian bertanda <strong>Tersedia di versi berikutnya</strong> belum ada
-        di aplikasi Play Store versi 1.2.0.
-      </div>
 
       {KELOMPOK.map((kelompok) => {
         const isi = filterKelompok(daftarBab, kelompok);

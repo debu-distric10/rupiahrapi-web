@@ -48,8 +48,6 @@ Ketuk tab **Kalkulator** di menu bawah. Di paling atas tampil kartu utama **Gaji
 
 ## 4. Uang Bocor
 
-> **Tersedia di versi berikutnya** — kalkulator Uang Bocor.
-
 Kebiasaan kecil Rp20.000–Rp35.000 sering tidak terasa per hari, tapi angkanya mengejutkan bila dihitung setahun.
 
 1. Buka **Kalkulator → Uang Bocor**.
@@ -62,8 +60,6 @@ Kebiasaan kecil Rp20.000–Rp35.000 sering tidak terasa per hari, tapi angkanya 
 
 ## 5. Apakah Worth It? (Cek sebelum checkout)
 
-> **Tersedia di versi berikutnya** — kalkulator Apakah Worth It?
-
 1. Buka **Kalkulator → Apakah Worth It?**.
 2. Masukkan nama barang, harganya (mis. sepatu `Rp850.000`), gaji bulananmu (otomatis terisi dari slip terakhir bila ada), dan perkiraan berapa kali barang itu akan dipakai.
 3. Kalkulator menghitung harga barang setara **berapa jam & hari kerja** (basis 173 jam/bulan), **biaya per pemakaian**, persen penghasilan, dan dampaknya ke saldo harianmu — lengkap dengan tombol **Nabung dulu lewat Target**.
@@ -73,8 +69,6 @@ Kebiasaan kecil Rp20.000–Rp35.000 sering tidak terasa per hari, tapi angkanya 
 ---
 
 ## 6. Ketahanan Dana Darurat
-
-> **Tersedia di versi berikutnya** — kalkulator Ketahanan Dana Darurat.
 
 1. Buka **Kalkulator → Dana Darurat**.
 2. Pilih rekening likuid yang ingin dihitung dan periksa pengeluaran bulanan (otomatis terisi dari rata-rata pengeluaran 3 bulan terakhir bila ada).

@@ -100,6 +100,20 @@ export const perjalanan: Tonggak[] = [
       },
     ],
   },
+  {
+    status: "rilis",
+    tanggal: "Desember 2026",
+    judul: "Pembaruan 1.3.0",
+    ringkas:
+      "Utang, cicilan, dan target tabungan kini bisa dicatat dalam Rupiah, " +
+      "dengan total yang rapi per mata uang.",
+    poin: [
+      { ikon: "🤝", teks: "Utang, cicilan, piutang, dan arisan dalam Rupiah, dibayar dari rekening Rupiah" },
+      { ikon: "🎯", teks: "Target tabungan dalam Rupiah, setoran dari rekening Rupiah" },
+      { ikon: "💱", teks: "Total yen dan Rupiah ditampilkan terpisah, plus perkiraan gabungan" },
+      { ikon: "🏠", teks: "Kekayaan bersih ikut menghitung utang dan piutang Rupiah" },
+    ],
+  },
 ];
 
 export const labelStatus: Record<StatusPerjalanan, string> = {
