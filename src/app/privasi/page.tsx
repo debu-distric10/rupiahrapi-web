@@ -15,13 +15,21 @@ export default function PrivasiPage() {
       <div className="prose">
       <article id="id">
         <h1>Kebijakan Privasi</h1>
-        <p className="meta">Berlaku sejak 25 Oktober 2026 · Aplikasi RupiahRapi untuk Android</p>
+        <p className="meta">Berlaku sejak 23 Desember 2026 · Aplikasi RupiahRapi untuk Android dan iPhone</p>
 
         <div className="note">
           <strong>Singkatnya:</strong> semua data keuanganmu disimpan <strong>terenkripsi hanya di HP-mu</strong>.
           RupiahRapi tidak meminta izin internet, tidak punya akun, tidak memasang iklan, dan tidak memakai alat
           analitik. Kami (pengembang) <strong>tidak bisa melihat</strong> datamu.
         </div>
+
+        <h2 id="iphone">Khusus iPhone</h2>
+        <p>Data disimpan terenkripsi di iPhone-mu dan kuncinya disimpan di Keychain. iOS tidak punya izin
+        internet seperti Android; RupiahRapi untuk iPhone tidak mengirim catatan, foto, atau data pemakaianmu
+        ke kami maupun pihak lain. Teks pada foto slip dibaca di perangkat memakai Vision, bawaan Apple,
+        bukan Google ML Kit. Face ID, Touch ID, dan kode sandi diperiksa oleh iOS; kami hanya menerima hasil
+        berhasil atau gagal. Kalau kamu mengaktifkan Cadangan iCloud di iPhone, data aplikasi bisa ikut
+        tersimpan di iCloud milikmu sesuai kebijakan Apple.</p>
 
         <h2>1. Siapa kami</h2>
         <p>RupiahRapi dibuat oleh pengembang perorangan untuk membantu karyawan di Indonesia mencatat dan
@@ -96,13 +104,20 @@ export default function PrivasiPage() {
 
       <article id="en" lang="en">
         <h1>Privacy Policy</h1>
-        <p className="meta">Effective October 25, 2026 · RupiahRapi for Android</p>
+        <p className="meta">Effective December 23, 2026 · RupiahRapi for Android and iPhone</p>
 
         <div className="note">
           <strong>In short:</strong> all your financial data is stored <strong>encrypted, only on your
           phone</strong>. RupiahRapi does not request internet access, has no accounts, no ads, and no analytics.
           We (the developer) <strong>cannot see</strong> your data.
         </div>
+
+        <h2 id="iphone-en">iPhone only</h2>
+        <p>Your data is stored encrypted on your iPhone and the key is kept in Keychain. iOS has no internet
+        permission like Android’s; RupiahRapi for iPhone does not send your records, photos, or usage data to
+        us or anyone else. Payslip text is read on device with Apple’s Vision framework, not Google ML Kit.
+        Face ID, Touch ID, and passcode checks are done by iOS; we only receive a success or failure result.
+        If you turn on iCloud Backup, app data may be included in your own iCloud under Apple’s policy.</p>
 
         <h2>1. Who we are</h2>
         <p>RupiahRapi is made by an individual developer to help employees in Indonesia record and manage their
